@@ -1,0 +1,23 @@
+#include <iostream>
+#define MIN(x,y) (x)<(y)?(x):(y)
+#define MAX(x,y) (x)>(y)?(x):(y)
+ 
+using namespace std;
+ 
+int main()
+{
+    float minv = 100000000, maxv = -10000000, midv = 0, value;
+    int n = 0;
+ 
+    while (true) {
+ 
+        cin >> value;
+        if (!value) break;
+ 
+        n++;
+        minv = MIN(minv, value);
+        maxv = MAX(maxv, value);
+        midv += value;
+        cout << minv << " " << midv / n << " " << maxv << "\n";
+    }
+}
